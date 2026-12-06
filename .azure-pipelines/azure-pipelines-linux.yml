@@ -165,8 +165,7 @@ jobs:
         vm_image: ubuntu-latest
         CONFIG_SHORT: linux_ppc64le_python3.14.____cp314
   timeoutInMinutes: 360
-  variables:
-  - group: anaconda-org
+  variables: []
 
   steps:
   # configure qemu binfmt-misc running.  This allows us to run docker containers

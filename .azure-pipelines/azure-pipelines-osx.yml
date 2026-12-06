@@ -97,8 +97,7 @@ jobs:
         vm_image: macOS-15
         CONFIG_SHORT: osx_arm64_python3.14.____cp314
   timeoutInMinutes: 360
-  variables:
-  - group: anaconda-org
+  variables: []
 
   steps:
   - script: |
