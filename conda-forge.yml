@@ -24,3 +24,5 @@ provider:
   win_64: azure
 test: native
 upload_on_branch: main
+workflow_settings:
+  free_disk_space: max
